@@ -1,0 +1,21 @@
+{
+  "experiment": "raw_t_k4",
+  "target": "native",
+  "cases": 20,
+  "regions": 5,
+  "folds": 4,
+  "origins_per_case": 40,
+  "field_cells": 4096,
+  "temporal_cells": 128,
+  "temporal_horizon_days": 120,
+  "bootstrap_replicates": 2000,
+  "calendar_block_years": 2,
+  "top_panels": "Pooled means; no uncertainty bands implied.",
+  "bottom_panels": "Archived paired percentile intervals; exploratory, shared calendar blocks, not independent cells or folds.",
+  "no_refits": true,
+  "figure_inches": [
+    7.1,
+    5.9
+  ],
+  "png_dpi": 600
+}

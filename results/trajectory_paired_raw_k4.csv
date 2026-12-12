@@ -1,0 +1,10 @@
+experiment,target,comparison,horizon,metric,new_minus_reference,ci_lower,ci_upper,paired_n,n_origin_years,bootstrap_draws_used,ci_status
+raw_t_k4,native,Hybrid_M3 minus M3,120,regional_mean_path_energy,-0.079155784965431,-0.1132385275042503,-0.0490405174261198,800,25,2000,computed
+raw_t_k4,native,Hybrid_M3 minus CLIM_ADJ,120,regional_mean_path_energy,-0.5111110877848956,-0.7425022682056112,-0.2679480487323677,800,25,2000,computed
+raw_t_k4,native,Hybrid_M3 minus HybridShuffled_M3,120,regional_mean_path_energy,-0.0428619075143971,-0.0461077145137364,-0.0398505660050144,800,25,2000,computed
+raw_t_k4,native,Hybrid_M3 minus M3,120,warm95_longest_spell_crps,-0.216236125,-0.2629635307067567,-0.1700759670216417,800,25,2000,computed
+raw_t_k4,native,Hybrid_M3 minus CLIM_ADJ,120,warm95_longest_spell_crps,0.4185747500000001,0.2437853210217124,0.5853952545715548,800,25,2000,computed
+raw_t_k4,native,Hybrid_M3 minus HybridShuffled_M3,120,warm95_longest_spell_crps,-2.4798125,-2.82062319592245,-2.1139755464134646,800,25,2000,computed
+raw_t_k4,native,Hybrid_M3 minus M3,120,warm99_longest_spell_crps,-0.0168314999999999,-0.036345699985212,0.0037134006735693,800,25,2000,computed
+raw_t_k4,native,Hybrid_M3 minus CLIM_ADJ,120,warm99_longest_spell_crps,-0.0853451249999999,-0.1616057676615216,-0.0109294674013439,800,25,2000,computed
+raw_t_k4,native,Hybrid_M3 minus HybridShuffled_M3,120,warm99_longest_spell_crps,-0.762305375,-0.9543781005858244,-0.5461611513769129,800,25,2000,computed
