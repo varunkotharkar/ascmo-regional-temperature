@@ -1,0 +1,1602 @@
+[
+  {
+    "task_id": 0,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 1,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 2,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 3,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 4,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 5,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 6,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 7,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 8,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 9,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 10,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 11,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 12,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 13,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 14,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 15,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 16,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 17,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 18,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 19,
+    "experiment": "raw_t_k4",
+    "spec_index": 0,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 20,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 21,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 22,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 23,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 24,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 25,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 26,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 27,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 28,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 29,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 30,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 31,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 32,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 33,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 34,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 35,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 36,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 37,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 38,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 39,
+    "experiment": "raw_t_k8",
+    "spec_index": 1,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 40,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 41,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 42,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 43,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 44,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 45,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 46,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 47,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 48,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 49,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 50,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 51,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 52,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 53,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 54,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 55,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 56,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 57,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 58,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 59,
+    "experiment": "raw_t_k12",
+    "spec_index": 2,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 60,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 61,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 62,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 63,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 64,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 65,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 66,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 67,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 68,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 69,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 70,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 71,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 72,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 73,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 74,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 75,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 76,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 77,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 78,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 79,
+    "experiment": "anomaly_t_k4",
+    "spec_index": 3,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 80,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 81,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 82,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 83,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 84,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 85,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 86,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 87,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 88,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 89,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 90,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 91,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 92,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 93,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 94,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 95,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 96,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 97,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 98,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 99,
+    "experiment": "anomaly_t_k8",
+    "spec_index": 4,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 100,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 101,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 102,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 103,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 104,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 105,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 106,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 107,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 108,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 109,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 110,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 111,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 112,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 113,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 114,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 115,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 116,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 117,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 118,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 119,
+    "experiment": "anomaly_t_k12",
+    "spec_index": 5,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 120,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 121,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 122,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 123,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 124,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 125,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 126,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 127,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 128,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 129,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 130,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 131,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 132,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 133,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 134,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 135,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 136,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 137,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 138,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 139,
+    "experiment": "raw_gaussian_k8",
+    "spec_index": 6,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 140,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 141,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 142,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 143,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 144,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 145,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 146,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 147,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 148,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 149,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 150,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 151,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 152,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 153,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 154,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 155,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 156,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 157,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 158,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 159,
+    "experiment": "raw_nocov_k8",
+    "spec_index": 7,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 160,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 161,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 162,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 163,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 164,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 165,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 166,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 167,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 168,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 169,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 170,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 171,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 172,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 173,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 174,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 175,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 176,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 177,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 178,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 179,
+    "experiment": "raw_nolagcap_k8",
+    "spec_index": 8,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 180,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "chicago",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 181,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "chicago",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 182,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "chicago",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 183,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "chicago",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 184,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "la",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 185,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "la",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 186,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "la",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 187,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "la",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 188,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "houston",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 189,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "houston",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 190,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "houston",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 191,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "houston",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 192,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "denver",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 193,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "denver",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 194,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "denver",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 195,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "denver",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  },
+  {
+    "task_id": 196,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "nyc",
+    "fold_index": 0,
+    "fold_id": "fold_00"
+  },
+  {
+    "task_id": 197,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "nyc",
+    "fold_index": 1,
+    "fold_id": "fold_01"
+  },
+  {
+    "task_id": 198,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "nyc",
+    "fold_index": 2,
+    "fold_id": "fold_02"
+  },
+  {
+    "task_id": 199,
+    "experiment": "raw_pc1only_k8",
+    "spec_index": 9,
+    "region": "nyc",
+    "fold_index": 3,
+    "fold_id": "fold_03"
+  }
+]
