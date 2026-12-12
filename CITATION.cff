@@ -3,6 +3,10 @@ message: "Please cite this software and numerical evidence when using the materi
 title: "Regional temperature field simulation: code and numerical evidence for ASCMO-2026-37"
 type: software
 version: "1.0.0"
+date-released: "2026-12-12"
+doi: "10.5281/zenodo.25113990"
+repository-code: "https://github.com/varunkotharkar/ascmo-regional-temperature"
+url: "https://doi.org/10.5281/zenodo.25113990"
 authors:
   - family-names: Kotharkar
     given-names: Varun

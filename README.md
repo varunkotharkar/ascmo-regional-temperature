@@ -2,6 +2,8 @@
 
 Research code and numerical evidence for *An Interpretable Low-Rank State-Space Model for Multi-Horizon Simulation of Large-Scale Regional Temperature Fields*, by Varun Kotharkar and Michael L. Stein, in *Advances in Statistical Climatology, Meteorology and Oceanography*.
 
+The archived version is available on [Zenodo](https://doi.org/10.5281/zenodo.25113990). The record includes a preview for browsing individual files in the ZIP.
+
 ## Get version 1.0.0
 
 [Download the complete release ZIP](https://github.com/varunkotharkar/ascmo-regional-temperature/releases/download/v1.0.0/ASCMO_Regional_Temperature_v1.0.0.zip). Its SHA-256 is `6fe9f3c40868a687d49df31860e05fd4e4f50c1e8cb28c94f777bc3521d7f76b`.
