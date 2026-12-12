@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "description": "Full reviewer revision: 5 regions x 4 expanding training folds x 10 targeted experiments = 200 tasks.",
+  "seed": 123,
+  "regions": [
+    "chicago",
+    "la",
+    "houston",
+    "denver",
+    "nyc"
+  ],
+  "folds": [
+    {
+      "id": "fold_00",
+      "train_start": "1940-01-01",
+      "train_end": "2000-12-31",
+      "test_start": "2001-01-01",
+      "test_end": "2010-12-31"
+    },
+    {
+      "id": "fold_01",
+      "train_start": "1940-01-01",
+      "train_end": "2005-12-31",
+      "test_start": "2006-01-01",
+      "test_end": "2015-12-31"
+    },
+    {
+      "id": "fold_02",
+      "train_start": "1940-01-01",
+      "train_end": "2010-12-31",
+      "test_start": "2011-01-01",
+      "test_end": "2020-12-31"
+    },
+    {
+      "id": "fold_03",
+      "train_start": "1940-01-01",
+      "train_end": "2015-12-31",
+      "test_start": "2016-01-01",
+      "test_end": "2025-12-31"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "raw_t_k4",
+      "pca_mode": "raw",
+      "rank": 4,
+      "cov_mode": "both",
+      "lag_rule": "descending",
+      "shock_dist": "studentt",
+      "base_models": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "anomaly_t_k4",
+      "pca_mode": "anomaly",
+      "rank": 4,
+      "cov_mode": "both",
+      "lag_rule": "descending",
+      "shock_dist": "studentt",
+      "base_models": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "raw_gaussian_k4",
+      "pca_mode": "raw",
+      "rank": 4,
+      "cov_mode": "both",
+      "lag_rule": "descending",
+      "shock_dist": "gaussian",
+      "base_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "raw_nocov_k4",
+      "pca_mode": "raw",
+      "rank": 4,
+      "cov_mode": "none",
+      "lag_rule": "descending",
+      "shock_dist": "studentt",
+      "base_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "raw_nolagcap_k4",
+      "pca_mode": "raw",
+      "rank": 4,
+      "cov_mode": "both",
+      "lag_rule": "flat",
+      "shock_dist": "studentt",
+      "base_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "raw_pc1only_k4",
+      "pca_mode": "raw",
+      "rank": 4,
+      "cov_mode": "both",
+      "lag_rule": "pc1_only",
+      "shock_dist": "studentt",
+      "base_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "raw_t_k8",
+      "pca_mode": "raw",
+      "rank": 8,
+      "cov_mode": "both",
+      "lag_rule": "descending",
+      "shock_dist": "studentt",
+      "base_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "raw_t_k12",
+      "pca_mode": "raw",
+      "rank": 12,
+      "cov_mode": "both",
+      "lag_rule": "descending",
+      "shock_dist": "studentt",
+      "base_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "anomaly_t_k8",
+      "pca_mode": "anomaly",
+      "rank": 8,
+      "cov_mode": "both",
+      "lag_rule": "descending",
+      "shock_dist": "studentt",
+      "base_models": [
+        "M1"
+      ]
+    },
+    {
+      "id": "anomaly_t_k12",
+      "pca_mode": "anomaly",
+      "rank": 12,
+      "cov_mode": "both",
+      "lag_rule": "descending",
+      "shock_dist": "studentt",
+      "base_models": [
+        "M1"
+      ]
+    }
+  ],
+  "validation_days": 1825,
+  "min_inner_train_days": 2920,
+  "inner_origins_per_season": 8,
+  "covariate_release_lag_days": 62,
+  "map_horizons": [
+    1,
+    7,
+    30,
+    120
+  ],
+  "temporal_pixel_subset": 128,
+  "bootstrap_B": 2000,
+  "model": {
+    "H_max": 120,
+    "horizons": [
+      1,
+      3,
+      7,
+      14,
+      30,
+      60,
+      90,
+      120
+    ],
+    "n_mc": 100,
+    "pixel_subset": 512,
+    "n_harm": 6,
+    "hybrid_fit_n_mc": 30,
+    "hybrid_tau_default": 120.0,
+    "hybrid_tau_n_bins": 24,
+    "hybrid_tau_grid": [
+      30,
+      60,
+      90,
+      120,
+      150,
+      180,
+      210,
+      240,
+      270,
+      300,
+      330,
+      360,
+      540,
+      720
+    ],
+    "hybrid_tau_interp": false,
+    "hybrid_build_legacy_compare": true,
+    "strict_origin_covariates": true,
+    "fail_on_m3_fallback": true,
+    "fail_on_invalid_forecasts": true,
+    "drift_screen_max_points": 2000,
+    "bootstrap_B": 2000,
+    "gru_tune_enable": true,
+    "gru_epochs": 200,
+    "gru_tune_epochs": 80,
+    "gru_L": 30,
+    "gru_hidden": 128,
+    "gru_L_grid": [
+      15,
+      30,
+      45
+    ],
+    "gru_hidden_grid": [
+      64,
+      128
+    ],
+    "gru_doy_harm": 6,
+    "episode_length": 90,
+    "episode_stride": 90,
+    "episode_jitter": 7,
+    "innovation_tune_val_days": 1825,
+    "innovation_tune_min_train_days": 2920,
+    "hybrid_shuffle_control": true
+  }
+}
