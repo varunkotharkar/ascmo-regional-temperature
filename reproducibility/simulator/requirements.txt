@@ -1,0 +1,9 @@
+# Python 3.10+; exact versions used in package checks are recorded separately.
+numpy>=1.24,<3
+pandas>=2.0,<3
+scipy>=1.10,<2
+scikit-learn>=1.2,<2
+statsmodels>=0.14,<1
+matplotlib>=3.7,<4
+# Install PyTorch separately using a wheel matching your cluster's CUDA setup.
+# M3 requires torch; CPU PyTorch also supports the smoke test.
