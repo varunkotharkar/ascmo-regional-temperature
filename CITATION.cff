@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and numerical evidence when using the material in this release."
+title: "Regional temperature field simulation: code and numerical evidence for ASCMO-2026-37"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Kotharkar
+    given-names: Varun
+  - family-names: Stein
+    given-names: Michael L.
+abstract: "Simulator source, fixed configurations, numerical summaries, manuscript tables, and figure inputs for the low-rank state-space model of regional temperature fields."
+keywords:
+  - statistical climatology
+  - temperature fields
+  - empirical orthogonal functions
+  - stochastic simulation
